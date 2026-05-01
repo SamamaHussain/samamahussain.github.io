@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Hydrio — Privacy Policy | Water Tracker App</title>
+    <meta name="description"
+        content="Privacy Policy for Hydrio water intake tracker. Learn how your hydration data stays private, local storage, AdMob ads, and your rights.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            background-color: #FFFFFF;
+            color: #1a2c3e;
+            line-height: 1.5;
+            scroll-behavior: smooth;
+        }
+
+        :root {
+            --primary: #227EFF;
+            --primary-accent: #4A9BFF;
+            --white: #FFFFFF;
+            --text-dark: #1f2f3e;
+            --text-soft: #2c3f4f;
+            --border-light: #eef2f8;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .policy-header {
+            background: #FFFFFF;
+            border-bottom: 2px solid var(--primary);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+        }
+
+        .header-inner {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: baseline;
+            justify-content: space-between;
+            padding: 1rem 0;
+            gap: 12px;
+        }
+
+        .logo-area h1 {
+            font-size: 1.7rem;
+            font-weight: 700;
+            color: #000000;
+            /* black title */
+            letter-spacing: -0.3px;
+        }
+
+        .logo-area p {
+            font-size: 0.85rem;
+            color: var(--primary);
+            font-weight: 500;
+        }
+
+        .policy-content {
+            background: #FFFFFF;
+            padding: 2rem 0 3rem;
+        }
+
+        h2 {
+            font-size: 1.75rem;
+            font-weight: 700;
+            margin: 1.8rem 0 1rem 0;
+            color: var(--primary);
+            border-left: 5px solid var(--primary);
+            padding-left: 1rem;
+        }
+
+        h3 {
+            font-size: 1.35rem;
+            font-weight: 600;
+            margin: 1.5rem 0 0.75rem 0;
+            color: #1a344f;
+        }
+
+        h4 {
+            font-weight: 600;
+            margin: 1rem 0 0.5rem;
+            color: #2c3e50;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            color: var(--text-soft);
+        }
+
+        a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+
+        a:hover {
+            color: var(--primary-accent);
+            text-decoration: underline;
+        }
+
+        ul,
+        ol {
+            margin: 0.75rem 0 1rem 1.8rem;
+        }
+
+        li {
+            margin: 0.4rem 0;
+            color: var(--text-soft);
+        }
+
+        .table-wrapper {
+            overflow-x: auto;
+            margin: 1.2rem 0 1.5rem;
+            border-radius: 20px;
+            border: 1px solid var(--border-light);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.95rem;
+            background: white;
+        }
+
+        th {
+            background-color: #f8fafd;
+            text-align: left;
+            padding: 12px 16px;
+            font-weight: 600;
+            color: var(--primary);
+            border-bottom: 2px solid var(--primary-accent);
+        }
+
+        td {
+            padding: 12px 16px;
+            border-bottom: 1px solid var(--border-light);
+            vertical-align: top;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        .info-note {
+            background: #F0F7FF;
+            border-left: 4px solid var(--primary);
+            padding: 1rem 1.4rem;
+            border-radius: 20px;
+            margin: 1.5rem 0;
+            font-size: 0.95rem;
+        }
+
+        .contact-card {
+            background: #FFFFFF;
+            border: 1px solid #e9eff5;
+            border-radius: 28px;
+            padding: 1.5rem;
+            margin-top: 1rem;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.02);
+        }
+
+        hr {
+            margin: 2rem 0;
+            border: none;
+            height: 1px;
+            background: linear-gradient(90deg, var(--primary-accent), transparent);
+        }
+
+        footer {
+            border-top: 1px solid var(--border-light);
+            background: #FFFFFF;
+            padding: 1.8rem 0;
+            text-align: center;
+            font-size: 0.85rem;
+            color: #5f6f80;
+        }
+
+        .back-to-top {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            background: var(--primary);
+            color: white;
+            width: 44px;
+            height: 44px;
+            border-radius: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            text-decoration: none;
+            box-shadow: 0 6px 14px rgba(34, 126, 255, 0.3);
+            transition: background 0.2s, transform 0.1s;
+            z-index: 99;
+        }
+
+        .back-to-top:hover {
+            background: var(--primary-accent);
+            text-decoration: none;
+            transform: translateY(-3px);
+        }
+
+        @media (max-width: 700px) {
+            .container {
+                padding: 0 18px;
+            }
+
+            h2 {
+                font-size: 1.5rem;
+            }
+
+            .header-inner {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            td,
+            th {
+                padding: 10px 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="policy-header">
+        <div class="container header-inner">
+            <div class="logo-area">
+                <h1>Hydrio</h1>
+                <p>Water Tracker</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="policy-content">
+        <div class="container">
+            <!-- Effective date as plain text in intro block -->
+            <div class="info-note">
+                <strong>Privacy Policy</strong><br>
+                <strong>App Name:</strong> Hydrio — Water Tracker<br>
+                <strong>Effective Date:</strong> May 1, 2026 &nbsp;|&nbsp; <strong>Last Updated:</strong> May 1, 2026
+            </div>
+
+            <!-- 1. Introduction -->
+            <section>
+                <h2>1. Introduction</h2>
+                <p>Welcome to <strong>Hydrio</strong> ("the App", "we", "our", or "us"). Hydrio is a personal hydration
+                    tracking application that helps you stay healthy by logging your daily water intake, setting
+                    hydration goals, receiving reminders, and tracking your consistency over time.</p>
+                <p>We are committed to protecting your privacy. This Privacy Policy explains what information the App
+                    collects, how it is used, where it is stored, and your rights regarding that information. Please
+                    read this policy carefully before using the App.</p>
+                <p>By downloading or using Hydrio, you agree to the practices described in this Privacy Policy.</p>
+            </section>
+
+            <!-- 2. Information We Collect -->
+            <section>
+                <h2>2. Information We Collect</h2>
+                <h3>2.1 Information You Provide</h3>
+                <p>The App allows you to enter the following personal preferences and health-related data:</p>
+                <ul>
+                    <li><strong>Daily Water Goal</strong> — The hydration target you set (e.g., 2000 ml per day).</li>
+                    <li><strong>Water Intake Logs</strong> — Records of each time you log water consumption, including
+                        the amount and timestamp.</li>
+                    <li><strong>Reminder Preferences</strong> — Your configured reminder schedule, including start time,
+                        end time, and notification interval.</li>
+                    <li><strong>Unit Preference</strong> — Your preferred measurement unit (milliliters or fluid
+                        ounces).</li>
+                </ul>
+                <p>This data is stored <strong>locally on your device only</strong> and is never transmitted to our
+                    servers unless you optionally enable cloud sync (see Section 2.4).</p>
+
+                <h3>2.2 Information Collected Automatically by Third-Party Services</h3>
+                <p>Hydrio integrates third-party services for advertising and payment processing. These services may
+                    automatically collect certain data when you use the App. Please refer to Section 6 for full details.
+                </p>
+                <p><strong>Data that may be collected automatically includes:</strong></p>
+                <ul>
+                    <li><strong>Advertising Identifier (IDFA/GAID)</strong> — Used by Google AdMob to serve relevant
+                        ads.</li>
+                    <li><strong>Device Information</strong> — Device model, OS version, screen size, language, and time
+                        zone.</li>
+                    <li><strong>IP Address</strong> — Used for general geographic location inference and fraud
+                        prevention.</li>
+                    <li><strong>App Interaction Data</strong> — Which ads you view or interact with.</li>
+                    <li><strong>Purchase & Subscription Data</strong> — In-app purchase history, subscription status,
+                        and entitlements, processed by RevenueCat.</li>
+                </ul>
+
+                <h3>2.3 Information We Directly Do NOT Collect</h3>
+                <p>Hydrio itself does <strong>not</strong> directly collect or store:</p>
+                <ul>
+                    <li>Your name, email address, or phone number</li>
+                    <li>Precise GPS location</li>
+                    <li>Camera or microphone data</li>
+                    <li>Contact list or calendar data</li>
+                    <li>Biometric data</li>
+                </ul>
+
+                <h3>2.4 Optional Firebase Sync (Google Sign-In)</h3>
+                <p>The App offers an <strong>optional</strong> feature that allows you to synchronize your hydration
+                    data across multiple devices. If you choose to enable this feature, you may log in using your Google
+                    account. After you grant consent, the App will securely back up and sync the following data to
+                    Firebase (a cloud service provided by Google):</p>
+                <ul>
+                    <li>Daily water intake logs</li>
+                    <li>Your hydration goal and unit preference</li>
+                    <li>Reminder schedule and notification settings</li>
+                </ul>
+                <p>This synchronization is <strong>entirely optional</strong> and requires your explicit action (logging
+                    in with Google). You can disable sync at any time from the App's settings, and you may also request
+                    deletion of your synced data by contacting us (see Section 14). If you never log in, no data is ever
+                    sent to Firebase. Firebase may collect basic account information (your Google user ID) to associate
+                    the data with your account. For more information, please review <a
+                        href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase's
+                        Privacy Policy</a>.</p>
+            </section>
+
+            <!-- 3. How We Use Your Information (table) -->
+            <section>
+                <h2>3. How We Use Your Information</h2>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Purpose</th>
+                                <th>Data Used</th>
+                                <th>Source</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Daily Progress Tracking</td>
+                                <td>Water intake logs, daily goal</td>
+                                <td>You (local or optional sync)</td>
+                            </tr>
+                            <tr>
+                                <td>History & Consistency View</td>
+                                <td>Past daily records</td>
+                                <td>You (local or optional sync)</td>
+                            </tr>
+                            <tr>
+                                <td>Streak Calculation</td>
+                                <td>Daily goal completion history</td>
+                                <td>You (local or optional sync)</td>
+                            </tr>
+                            <tr>
+                                <td>Hydration Reminders</td>
+                                <td>Reminder schedule preferences</td>
+                                <td>You (local)</td>
+                            </tr>
+                            <tr>
+                                <td>Settings Persistence</td>
+                                <td>Goal, units, reminder config</td>
+                                <td>You (local or optional sync)</td>
+                            </tr>
+                            <tr>
+                                <td>Displaying Advertisements</td>
+                                <td>Device info, ad ID, IP address</td>
+                                <td>Google AdMob</td>
+                            </tr>
+                            <tr>
+                                <td>Processing Payments & Subscriptions</td>
+                                <td>Purchase history, entitlements</td>
+                                <td>RevenueCat</td>
+                            </tr>
+                            <tr>
+                                <td>Cloud Sync (Optional)</td>
+                                <td>Hydration logs, goals, reminders</td>
+                                <td>Firebase (only if you enable sync)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- 4. Data Storage -->
+            <section>
+                <h2>4. Data Storage</h2>
+                <h3>4.1 Your App Data — Local by Default</h3>
+                <p>All hydration data you enter (water logs, goals, settings) is stored <strong>locally on your
+                        device</strong> using SharedPreferences. Unless you opt in to Firebase sync, this data never
+                    leaves your device.</p>
+                <h3>4.2 Optional Cloud Storage (Firebase)</h3>
+                <p>If you choose to sign in with Google and enable cloud sync, your hydration data will be stored in
+                    Firebase Firestore. This allows you to access the same data across multiple devices. You may disable
+                    sync or delete your cloud data at any time.</p>
+                <h3>4.3 No Account Required for Core Use</h3>
+                <p>Hydrio does not require you to create an account. The core features work entirely offline without any
+                    login.</p>
+                <h3>4.4 Data Retention</h3>
+                <p>Your local app data is retained for as long as the App is installed. Uninstalling the App permanently
+                    deletes all locally stored data. Cloud data associated with your Google account will be retained
+                    until you request deletion or remove the App's access via your Google account settings.</p>
+            </section>
+
+            <!-- 5. Local Notifications -->
+            <section>
+                <h2>5. Local Notifications</h2>
+                <p>Hydrio uses <strong>local push notifications</strong> to remind you to drink water based on the
+                    schedule you configure. These notifications are:</p>
+                <ul>
+                    <li>Scheduled and triggered <strong>entirely on your device</strong>.</li>
+                    <li>Not connected to any external push notification server.</li>
+                    <li>Never used to send promotional or marketing content.</li>
+                </ul>
+                <p>You can enable, configure, or disable hydration reminders at any time within the App's Settings
+                    screen or via your device's system notification settings.</p>
+            </section>
+
+            <!-- 6. Third-Party Services -->
+            <section>
+                <h2>6. Third-Party Services</h2>
+                <p>Hydrio uses the following third-party services. By using the App, you acknowledge that these services
+                    may collect and process data according to their own privacy policies.</p>
+
+                <h3>6.1 Google AdMob (Advertising)</h3>
+                <p>The App uses <strong>Google AdMob</strong>, provided by Google LLC, to display advertisements. AdMob
+                    may collect and use the following data to serve and measure ads:</p>
+                <ul>
+                    <li><strong>Advertising Identifier</strong> — Google Advertising ID (GAID on Android / IDFA on iOS)
+                    </li>
+                    <li><strong>Device & Network Information</strong> — Device model, OS version, mobile network, IP
+                        address</li>
+                    <li><strong>App Usage Data</strong> — Ad impressions, clicks, and interactions</li>
+                    <li><strong>Inferred Location</strong> — Derived from your IP address (not precise GPS)</li>
+                </ul>
+                <p><strong>Purpose:</strong> Serving relevant advertisements, measuring ad performance, and fraud
+                    prevention.</p>
+                <p><strong>Opt-Out of Personalized Ads:</strong><br>
+                    You can opt out of interest-based advertising at any time:
+                    <strong>Android:</strong> Settings → Google → Ads → Opt out of Ads Personalization<br>
+                    <strong>iOS:</strong> Settings → Privacy & Security → Apple Advertising → Turn off Personalized
+                    Ads<br>
+                    You can also reset your advertising ID at any time in your device settings.
+                </p>
+                <p><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy
+                        Policy</a> | <a href="https://support.google.com/admob/answer/6128543" target="_blank"
+                        rel="noopener">AdMob Terms</a></p>
+
+                <h3>6.2 RevenueCat (Payments & Subscriptions)</h3>
+                <p>The App uses <strong>RevenueCat</strong>, provided by RevenueCat, Inc., to manage in-app purchases
+                    and subscription entitlements. RevenueCat may collect:</p>
+                <ul>
+                    <li><strong>Purchase History</strong> — Records of in-app purchases and subscriptions made through
+                        the App.</li>
+                    <li><strong>Subscription Status & Entitlements</strong> — Whether you have an active subscription
+                        and which features you have access to.</li>
+                    <li><strong>Device Identifiers</strong> — Anonymous device-level identifiers used to link purchases
+                        to your device.</li>
+                    <li><strong>App Version & Platform</strong> — Used to manage cross-platform subscription state.</li>
+                </ul>
+                <p><strong>Purpose:</strong> Processing in-app purchases, managing subscription access, preventing
+                    fraud, and providing customer support for billing issues.</p>
+                <p><strong>Note:</strong> All actual payment transactions are processed by the <strong>Google Play
+                        Store</strong> or <strong>Apple App Store</strong>, not by us or RevenueCat. We never see or
+                    store your credit card or payment details.</p>
+                <p><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat Privacy
+                        Policy</a></p>
+
+                <h3>6.3 Firebase (Optional Cloud Sync)</h3>
+                <p>If you choose to enable cloud sync, the App uses <strong>Firebase</strong> (provided by Google) to
+                    store your hydration data. Firebase may collect and process your Google account identifier, device
+                    information, and the hydration data you choose to sync. This feature is entirely optional.</p>
+                <p><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy
+                        & Security</a></p>
+            </section>
+
+            <!-- 7. Data Sharing -->
+            <section>
+                <h2>7. Data Sharing</h2>
+                <p>We do <strong>not</strong> sell or rent your personal information. We share data only in the
+                    following limited circumstances:</p>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Recipient</th>
+                                <th>Data Shared</th>
+                                <th>Reason</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Google AdMob</td>
+                                <td>Ad ID, device info, IP</td>
+                                <td>Ad serving & measurement</td>
+                            </tr>
+                            <tr>
+                                <td>RevenueCat</td>
+                                <td>Purchase data, device ID</td>
+                                <td>Subscription management</td>
+                            </tr>
+                            <tr>
+                                <td>Google/Apple Play Stores</td>
+                                <td>Payment info</td>
+                                <td>Processing your purchases</td>
+                            </tr>
+                            <tr>
+                                <td>Firebase (optional)</td>
+                                <td>Hydration logs, goals, preferences</td>
+                                <td>Cloud sync (only if user opts in)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>No other third parties receive your data. The hydration data you log is never shared with anyone
+                    unless you explicitly enable cloud sync which stores it in your personal Firebase container.</p>
+            </section>
+
+            <!-- 8. Children's Privacy -->
+            <section>
+                <h2>8. Children's Privacy</h2>
+                <p>Hydrio displays advertisements and offers in-app purchases, and therefore may <strong>not be suitable
+                        for children under the age of 13</strong> without parental consent.</p>
+                <ul>
+                    <li>We do not knowingly collect personal information from children under 13.</li>
+                    <li>Google AdMob is configured to serve <strong>non-personalized ads</strong> where required by law
+                        (e.g., for users in the European Economic Area or where child-directed treatment is applicable).
+                    </li>
+                    <li>If you believe your child has used the App and provided personal information, please contact us
+                        immediately so we can take appropriate action.</li>
+                </ul>
+            </section>
+
+            <!-- 9. Security -->
+            <section>
+                <h2>9. Security</h2>
+                <p>We take the following steps to protect your data:</p>
+                <ul>
+                    <li>Hydration data is stored locally using the platform's native secure storage.</li>
+                    <li>Optional Firebase sync uses industry-standard encryption in transit and at rest.</li>
+                    <li>We do not operate servers that store your personal app data beyond optional Firebase.</li>
+                    <li>Third-party services (AdMob, RevenueCat, Firebase) use industry-standard encryption and security
+                        practices.</li>
+                    <li>The App requests only the minimum device permissions necessary for its functionality.</li>
+                </ul>
+                <p>No method of electronic storage or transmission is 100% secure. We encourage you to keep your device
+                    secured with a screen lock.</p>
+            </section>
+
+            <!-- 10. Permissions Used -->
+            <section>
+                <h2>10. Permissions Used</h2>
+                <p>The App may request the following device permissions:</p>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Permission</th>
+                                <th>Purpose</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><code>POST_NOTIFICATIONS</code> (Android 13+)</td>
+                                <td>To display water drinking reminders</td>
+                            </tr>
+                            <tr>
+                                <td><code>SCHEDULE_EXACT_ALARM</code> (Android 12+)</td>
+                                <td>To schedule reminders at precise times</td>
+                            </tr>
+                            <tr>
+                                <td><code>RECEIVE_BOOT_COMPLETED</code></td>
+                                <td>To restore reminder schedules after device restart</td>
+                            </tr>
+                            <tr>
+                                <td><code>VIBRATE</code></td>
+                                <td>To accompany notification alerts</td>
+                            </tr>
+                            <tr>
+                                <td><code>INTERNET</code></td>
+                                <td>Required by Google AdMob, RevenueCat, and optional Firebase sync</td>
+                            </tr>
+                            <tr>
+                                <td><code>ACCESS_NETWORK_STATE</code></td>
+                                <td>Required by AdMob to check network connectivity before loading ads</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>No permissions related to location, camera, microphone, contacts, or file storage are used.</p>
+            </section>
+
+            <!-- 11. Your Rights and Choices -->
+            <section>
+                <h2>11. Your Rights and Choices</h2>
+                <h3>11.1 Your App Data</h3>
+                <p>Since Hydrio stores hydration data locally (or optionally in the cloud), you have full control:</p>
+                <ul>
+                    <li><strong>Access:</strong> View your data directly within the App.</li>
+                    <li><strong>Correction:</strong> Edit settings, goals, and preferences at any time.</li>
+                    <li><strong>Deletion (Local):</strong> Uninstall the App or clear its data via your device's App
+                        Manager to erase all local data.</li>
+                    <li><strong>Deletion (Cloud):</strong> If you used Firebase sync, you can remove your cloud data by
+                        disabling sync within the App or contacting us to request deletion.</li>
+                </ul>
+                <h3>11.2 Advertising Choices</h3>
+                <p>Opt out of personalized ads via your device's advertising settings (see Section 6.1). In the EEA/UK,
+                    a consent dialog will appear before personalized ads are shown.</p>
+                <h3>11.3 Subscription & Purchase Data</h3>
+                <p>To request deletion of your RevenueCat data, contact us at the email below and we will process the
+                    request on your behalf. To manage or cancel subscriptions, use the <strong>Google Play
+                        Store</strong> or <strong>Apple App Store</strong> subscription management settings.</p>
+                <h3>11.4 GDPR / CCPA Rights</h3>
+                <p>If you are located in the European Economic Area, UK, or California, you have the right to: know what
+                    personal data is collected, request correction or deletion, object to processing, and data
+                    portability. To exercise any of these rights, contact us at the email in Section 14.</p>
+            </section>
+
+            <!-- 12, 13, 14 -->
+            <section>
+                <h2>12. Changes to This Privacy Policy</h2>
+                <p>We may update this Privacy Policy from time to time. If we make material changes, we will update the
+                    "Last Updated" date at the top of this document and notify you via an in-app notice where
+                    appropriate.</p>
+                <p>We encourage you to review this policy periodically. Continued use of the App after any changes
+                    constitutes your acceptance of the updated policy.</p>
+
+                <h2>13. Governing Law</h2>
+                <p>This Privacy Policy is governed by and construed in accordance with applicable laws. Any disputes
+                    arising under this policy shall be resolved in good faith between you and the developer.</p>
+
+                <h2>14. Contact Us</h2>
+                <div class="contact-card">
+                    <p>If you have any questions, concerns, or data-related requests regarding this Privacy Policy,
+                        please contact us:</p>
+                    <p><strong>Developer:</strong> Samama Hussain<br>
+                        <strong>Email:</strong> <a
+                            href="mailto:support.ominilogics@gmail.com">support.ominilogics@gmail.com</a><br>
+                        <strong>App Name:</strong> Hydrio — Water Tracker
+                    </p>
+                </div>
+            </section>
+
+            <!-- compliance note -->
+            <div class="info-note">
+                <strong>Regulatory Compliance</strong><br>
+                This privacy policy was written to comply with Google Play Store requirements, the General Data
+                Protection Regulation (GDPR), the California Consumer Privacy Act (CCPA), the Children's Online Privacy
+                Protection Act (COPPA), and Google AdMob's Publisher Policies.
+            </div>
+            <hr>
+            <p style="font-size: 0.85rem; text-align: center;">Your hydration data stays private, on your device,
+                always. Optional cloud sync gives you flexibility without compromising control.</p>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 Hydrio — Water Tracker. Prioritizing transparency & privacy.</p>
+            <p style="margin-top: 6px;">Stay hydrated, stay in control.</p>
+        </div>
+    </footer>
+
+    <a href="#" class="back-to-top" aria-label="Back to top">↑</a>
+
+    <script>
+        (function () {
+            const backButton = document.querySelector('.back-to-top');
+            if (backButton) {
+                backButton.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                });
+            }
+        })();
+    </script>
+</body>
+
+</html>
